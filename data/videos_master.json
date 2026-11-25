@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "video_id": "rMjZN4viuck",
+      "title": "Mubahillah kon Jeeta ??",
+      "url": "https://www.youtube.com/watch?v=rMjZN4viuck",
+      "upload_date": "2026-11-25",
+      "description": "if you like Adam Seeker's videos and would like to support, join patreon link:\nhttps://www.patreon.com/adamseeker\n\nTo contact me, please join my discord Server: \nhttps://discord.gg/WmDZHqJvKB",
+      "status": "uncategorized",
+      "auto_detected": true,
+      "needs_review": true,
+      "last_checked": "2026-11-25"
+    },
+    {
       "video_id": "W2jN-WYEEnw",
       "title": "Why I do not accept Islam",
       "url": "https://www.youtube.com/watch?v=W2jN-WYEEnw",
@@ -2362,8 +2373,8 @@
       "last_checked": "2026-10-04"
     }
   ],
-  "last_updated": "2026-11-20",
-  "total_videos": 211,
+  "last_updated": "2026-11-25",
+  "total_videos": 212,
   "channel_url": "https://www.youtube.com/@AdamSeekerOfficial",
   "rebuild_date": "2026-10-04",
   "rebuild_reason": "Complete rebuild from scratch"
