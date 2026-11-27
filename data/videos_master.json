@@ -1,6 +1,28 @@
 {
   "videos": [
     {
+      "video_id": "PGeVonVGiF4",
+      "title": "kiya tamam mazahib Allah ke bare min sakhate hen?",
+      "url": "https://www.youtube.com/watch?v=PGeVonVGiF4",
+      "upload_date": "2026-11-27",
+      "description": "if you like Adam Seeker's videos and would like to support, join patreon link\nhttps://www.patreon.com/adamseeker\n\nTo contact me, please join my discord Server: \nhttps://discord.gg/WmDZHqJvKB\n\ntiktok account\nhttps://www.tiktok.com/@adam.seeker.official",
+      "status": "uncategorized",
+      "auto_detected": true,
+      "needs_review": true,
+      "last_checked": "2026-11-27"
+    },
+    {
+      "video_id": "uQ_zX_S1lTs",
+      "title": "Adam Seeker ka safar in a song",
+      "url": "https://www.youtube.com/watch?v=uQ_zX_S1lTs",
+      "upload_date": "2026-11-27",
+      "description": "if you like Adam Seeker's videos and would like to support, join patreon link\nhttps://www.patreon.com/adamseeker\n\nTo contact me, please join my discord Server: \nhttps://discord.gg/WmDZHqJvKB\n\ntiktok account\nhttps://www.tiktok.com/@adam.seeker.official\n#song \n#songs",
+      "status": "uncategorized",
+      "auto_detected": true,
+      "needs_review": true,
+      "last_checked": "2026-11-27"
+    },
+    {
       "video_id": "rMjZN4viuck",
       "title": "Mubahillah kon Jeeta ??",
       "url": "https://www.youtube.com/watch?v=rMjZN4viuck",
@@ -2373,8 +2395,8 @@
       "last_checked": "2026-10-04"
     }
   ],
-  "last_updated": "2026-11-25",
-  "total_videos": 212,
+  "last_updated": "2026-11-27",
+  "total_videos": 214,
   "channel_url": "https://www.youtube.com/@AdamSeekerOfficial",
   "rebuild_date": "2026-10-04",
   "rebuild_reason": "Complete rebuild from scratch"

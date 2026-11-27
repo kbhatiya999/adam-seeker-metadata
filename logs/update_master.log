@@ -4595,3 +4595,19 @@
 2026-11-25 16:43:31,129 - INFO - ✅ Successfully added 1 new videos
 2026-11-25 16:43:31,129 - INFO - 📊 Total videos in master list: 212
 2026-11-25 16:43:31,129 - INFO - 🆕 New: Mubahillah kon Jeeta ?? (2026-11-25)
+2026-11-27 16:02:13,409 - INFO - ⚙️  MASTER_LIST_METHOD not set: using youtube_api (API key present)
+2026-11-27 16:02:13,409 - INFO - 🔑 YouTube API key provided
+2026-11-27 16:02:13,411 - INFO - 🚀 Starting video list update...
+2026-11-27 16:02:13,413 - INFO - 📊 Current master list has 212 existing videos
+2026-11-27 16:02:13,413 - INFO - 🔑 Using YouTube Data API to get channel ID
+2026-11-27 16:02:13,639 - INFO - ✅ Found channel ID via API: UCLXC98YXDDPoaVEQsWPg4ow
+2026-11-27 16:02:13,640 - INFO - 🔑 Using YouTube Data API for video discovery
+2026-11-27 16:02:13,640 - INFO - 🔑 Fetching videos using YouTube Data API v3 (max: 50)
+2026-11-27 16:02:13,717 - INFO - 📺 Found uploads playlist: UULXC98YXDDPoaVEQsWPg4ow
+2026-11-27 16:02:14,186 - INFO - ✅ Successfully fetched 50 videos from YouTube Data API
+2026-11-27 16:02:14,186 - INFO - 🔍 Found 2 new videos (filtered from 50 total)
+2026-11-27 16:02:14,188 - INFO - Master list updated successfully
+2026-11-27 16:02:14,188 - INFO - ✅ Successfully added 2 new videos
+2026-11-27 16:02:14,188 - INFO - 📊 Total videos in master list: 214
+2026-11-27 16:02:14,188 - INFO - 🆕 New: kiya tamam mazahib Allah ke bare min sakhate hen? (2026-11-27)
+2026-11-27 16:02:14,188 - INFO - 🆕 New: Adam Seeker ka safar in a song (2026-11-27)
