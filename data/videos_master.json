@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "video_id": "rQWIy87JkTU",
+      "title": "Why I left Islam?",
+      "url": "https://www.youtube.com/watch?v=rQWIy87JkTU",
+      "upload_date": "2026-12-02",
+      "description": "if you like Adam Seeker's videos and would like to support, join patreon link\nhttps://www.patreon.com/adamseeker\n\nTo contact me, please join my discord Server: \nhttps://discord.gg/WmDZHqJvKB\n\ntiktok account\nhttps://www.tiktok.com/@adam.seeker.official\n#islam\n#apostate\n#murtid",
+      "status": "uncategorized",
+      "auto_detected": true,
+      "needs_review": true,
+      "last_checked": "2026-12-03"
+    },
+    {
       "video_id": "PGeVonVGiF4",
       "title": "kiya tamam mazahib Allah ke bare min sakhate hen?",
       "url": "https://www.youtube.com/watch?v=PGeVonVGiF4",
@@ -2395,8 +2406,8 @@
       "last_checked": "2026-10-04"
     }
   ],
-  "last_updated": "2026-11-27",
-  "total_videos": 214,
+  "last_updated": "2026-12-03",
+  "total_videos": 215,
   "channel_url": "https://www.youtube.com/@AdamSeekerOfficial",
   "rebuild_date": "2026-10-04",
   "rebuild_reason": "Complete rebuild from scratch"
