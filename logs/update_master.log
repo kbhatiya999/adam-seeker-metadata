@@ -4626,3 +4626,18 @@
 2026-12-03 06:07:49,971 - INFO - ✅ Successfully added 1 new videos
 2026-12-03 06:07:49,971 - INFO - 📊 Total videos in master list: 215
 2026-12-03 06:07:49,971 - INFO - 🆕 New: Why I left Islam? (2026-12-02)
+2026-12-04 14:15:39,474 - INFO - ⚙️  MASTER_LIST_METHOD not set: using youtube_api (API key present)
+2026-12-04 14:15:39,474 - INFO - 🔑 YouTube API key provided
+2026-12-04 14:15:39,476 - INFO - 🚀 Starting video list update...
+2026-12-04 14:15:39,478 - INFO - 📊 Current master list has 215 existing videos
+2026-12-04 14:15:39,478 - INFO - 🔑 Using YouTube Data API to get channel ID
+2026-12-04 14:15:39,890 - INFO - ✅ Found channel ID via API: UCLXC98YXDDPoaVEQsWPg4ow
+2026-12-04 14:15:39,891 - INFO - 🔑 Using YouTube Data API for video discovery
+2026-12-04 14:15:39,891 - INFO - 🔑 Fetching videos using YouTube Data API v3 (max: 50)
+2026-12-04 14:15:40,003 - INFO - 📺 Found uploads playlist: UULXC98YXDDPoaVEQsWPg4ow
+2026-12-04 14:15:40,493 - INFO - ✅ Successfully fetched 50 videos from YouTube Data API
+2026-12-04 14:15:40,493 - INFO - 🔍 Found 1 new videos (filtered from 50 total)
+2026-12-04 14:15:40,495 - INFO - Master list updated successfully
+2026-12-04 14:15:40,496 - INFO - ✅ Successfully added 1 new videos
+2026-12-04 14:15:40,496 - INFO - 📊 Total videos in master list: 216
+2026-12-04 14:15:40,496 - INFO - 🆕 New: Muhammad se pehle koi nabi  maslman nihen tha.- None of the Prophets were Muslim i (2026-12-04)

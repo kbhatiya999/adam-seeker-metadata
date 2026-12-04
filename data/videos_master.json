@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "video_id": "XtxY0maCguM",
+      "title": "Muhammad se pehle koi nabi  maslman nihen tha.- None of the Prophets were Muslim i",
+      "url": "https://www.youtube.com/watch?v=XtxY0maCguM",
+      "upload_date": "2026-12-04",
+      "description": "if you like Adam Seeker's videos and would like to support, join patreon link\nhttps://www.patreon.com/adamseeker\n\nTo contact me, please join my discord Server: \nhttps://discord.gg/WmDZHqJvKB\n\ntiktok account\nhttps://www.tiktok.com/@adam.seeker.official\n#nabi\n#islam\n#muhammad\n#prophet",
+      "status": "uncategorized",
+      "auto_detected": true,
+      "needs_review": true,
+      "last_checked": "2026-12-04"
+    },
+    {
       "video_id": "rQWIy87JkTU",
       "title": "Why I left Islam?",
       "url": "https://www.youtube.com/watch?v=rQWIy87JkTU",
@@ -2406,8 +2417,8 @@
       "last_checked": "2026-10-04"
     }
   ],
-  "last_updated": "2026-12-03",
-  "total_videos": 215,
+  "last_updated": "2026-12-04",
+  "total_videos": 216,
   "channel_url": "https://www.youtube.com/@AdamSeekerOfficial",
   "rebuild_date": "2026-10-04",
   "rebuild_reason": "Complete rebuild from scratch"
