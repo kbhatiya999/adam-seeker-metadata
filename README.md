@@ -317,7 +317,7 @@ Docker itself is never uninstalled.
 | [README_AUTOMATION.md](README_AUTOMATION.md) | Every task in detail: videos, methods, transcripts, profiles, menu, dashboard, chat, Docker |
 | [README_REBUILD.md](README_REBUILD.md) | Rebuilding the whole list safely |
 | [docs/architecture.md](docs/architecture.md) | How the code is organised: SDKs, apps, plugins |
-| [docs/primer/](docs/primer/) | Short lessons for new contributors |
+| [docs/primer/](docs/primer/) | Short lessons for new contributors; start with [the project at a glance](docs/primer/01-project-overview.md) |
 | [eval/README.md](eval/README.md) | The evaluation questions and how strategies are scored |
 | [AGENTS.md](AGENTS.md) | The rules for AI coding agents, also a dense summary for people |
 
