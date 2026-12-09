@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "video_id": "1M11pvD1idc",
+      "title": "Welcome to my Birthday Special Stream",
+      "url": "https://www.youtube.com/watch?v=1M11pvD1idc",
+      "upload_date": "2026-12-09",
+      "description": "if you like Adam Seeker's videos and would like to support, join patreon link\nhttps://www.patreon.com/adamseeker\n\nTo contact me, please join my discord Server: \nhttps://discord.gg/WmDZHqJvKB\n\ntiktok account\nhttps://www.tiktok.com/@adam.seeker.official",
+      "status": "uncategorized",
+      "auto_detected": true,
+      "needs_review": true,
+      "last_checked": "2026-12-09"
+    },
+    {
       "video_id": "XtxY0maCguM",
       "title": "Muhammad se pehle koi nabi  maslman nihen tha.- None of the Prophets were Muslim i",
       "url": "https://www.youtube.com/watch?v=XtxY0maCguM",
@@ -2417,8 +2428,8 @@
       "last_checked": "2026-10-04"
     }
   ],
-  "last_updated": "2026-12-04",
-  "total_videos": 216,
+  "last_updated": "2026-12-09",
+  "total_videos": 217,
   "channel_url": "https://www.youtube.com/@AdamSeekerOfficial",
   "rebuild_date": "2026-10-04",
   "rebuild_reason": "Complete rebuild from scratch"
