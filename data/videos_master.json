@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "video_id": "kMUCf8QTnwI",
+      "title": "Isa kon hai quran ki ruh se? who is Isa",
+      "url": "https://www.youtube.com/watch?v=kMUCf8QTnwI",
+      "upload_date": "2026-12-11",
+      "description": "if you like Adam Seeker's videos and would like to support, join patreon link\nhttps://www.patreon.com/adamseeker\n\nTo contact me, please join my discord Server: \nhttps://discord.gg/WmDZHqJvKB\n\ntiktok account\nhttps://www.tiktok.com/@adam.seeker.official",
+      "status": "uncategorized",
+      "auto_detected": true,
+      "needs_review": true,
+      "last_checked": "2026-12-11"
+    },
+    {
       "video_id": "1M11pvD1idc",
       "title": "Welcome to my Birthday Special Stream",
       "url": "https://www.youtube.com/watch?v=1M11pvD1idc",
@@ -2428,8 +2439,8 @@
       "last_checked": "2026-10-04"
     }
   ],
-  "last_updated": "2026-12-09",
-  "total_videos": 217,
+  "last_updated": "2026-12-11",
+  "total_videos": 218,
   "channel_url": "https://www.youtube.com/@AdamSeekerOfficial",
   "rebuild_date": "2026-10-04",
   "rebuild_reason": "Complete rebuild from scratch"
