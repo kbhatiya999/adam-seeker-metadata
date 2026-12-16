@@ -4671,3 +4671,18 @@
 2026-12-11 22:48:28,919 - INFO - ✅ Successfully added 1 new videos
 2026-12-11 22:48:28,919 - INFO - 📊 Total videos in master list: 218
 2026-12-11 22:48:28,919 - INFO - 🆕 New: Isa kon hai quran ki ruh se? who is Isa (2026-12-11)
+2026-12-16 16:38:53,425 - INFO - ⚙️  MASTER_LIST_METHOD not set: using youtube_api (API key present)
+2026-12-16 16:38:53,425 - INFO - 🔑 YouTube API key provided
+2026-12-16 16:38:53,427 - INFO - 🚀 Starting video list update...
+2026-12-16 16:38:53,429 - INFO - 📊 Current master list has 218 existing videos
+2026-12-16 16:38:53,429 - INFO - 🔑 Using YouTube Data API to get channel ID
+2026-12-16 16:38:53,718 - INFO - ✅ Found channel ID via API: UCLXC98YXDDPoaVEQsWPg4ow
+2026-12-16 16:38:53,720 - INFO - 🔑 Using YouTube Data API for video discovery
+2026-12-16 16:38:53,720 - INFO - 🔑 Fetching videos using YouTube Data API v3 (max: 50)
+2026-12-16 16:38:53,843 - INFO - 📺 Found uploads playlist: UULXC98YXDDPoaVEQsWPg4ow
+2026-12-16 16:38:54,223 - INFO - ✅ Successfully fetched 50 videos from YouTube Data API
+2026-12-16 16:38:54,223 - INFO - 🔍 Found 1 new videos (filtered from 50 total)
+2026-12-16 16:38:54,225 - INFO - Master list updated successfully
+2026-12-16 16:38:54,225 - INFO - ✅ Successfully added 1 new videos
+2026-12-16 16:38:54,225 - INFO - 📊 Total videos in master list: 219
+2026-12-16 16:38:54,225 - INFO - 🆕 New: Christmas 25 dec ko kyoun? (2026-12-16)
