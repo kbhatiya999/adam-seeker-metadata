@@ -4701,3 +4701,18 @@
 2026-12-18 11:55:42,317 - INFO - ✅ Successfully added 1 new videos
 2026-12-18 11:55:42,317 - INFO - 📊 Total videos in master list: 220
 2026-12-18 11:55:42,317 - INFO - 🆕 New: Open Live Stream - Isa vs Jesus (2026-12-18)
+2026-12-22 13:24:36,283 - INFO - ⚙️  MASTER_LIST_METHOD not set: using youtube_api (API key present)
+2026-12-22 13:24:36,283 - INFO - 🔑 YouTube API key provided
+2026-12-22 13:24:36,286 - INFO - 🚀 Starting video list update...
+2026-12-22 13:24:36,288 - INFO - 📊 Current master list has 220 existing videos
+2026-12-22 13:24:36,288 - INFO - 🔑 Using YouTube Data API to get channel ID
+2026-12-22 13:24:36,594 - INFO - ✅ Found channel ID via API: UCLXC98YXDDPoaVEQsWPg4ow
+2026-12-22 13:24:36,595 - INFO - 🔑 Using YouTube Data API for video discovery
+2026-12-22 13:24:36,595 - INFO - 🔑 Fetching videos using YouTube Data API v3 (max: 50)
+2026-12-22 13:24:36,727 - INFO - 📺 Found uploads playlist: UULXC98YXDDPoaVEQsWPg4ow
+2026-12-22 13:24:37,153 - INFO - ✅ Successfully fetched 50 videos from YouTube Data API
+2026-12-22 13:24:37,153 - INFO - 🔍 Found 1 new videos (filtered from 50 total)
+2026-12-22 13:24:37,156 - INFO - Master list updated successfully
+2026-12-22 13:24:37,156 - INFO - ✅ Successfully added 1 new videos
+2026-12-22 13:24:37,156 - INFO - 📊 Total videos in master list: 221
+2026-12-22 13:24:37,156 - INFO - 🆕 New: Imam Qari Muhammad Abdullah bhaag gaya (2026-12-21)
