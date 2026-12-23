@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "video_id": "UgJZ-X6YYTQ",
+      "title": "Merry Christmas everyone",
+      "url": "https://www.youtube.com/watch?v=UgJZ-X6YYTQ",
+      "upload_date": "2026-12-23",
+      "description": "if you like Adam Seeker's videos and would like to support, join patreon link\nhttps://www.patreon.com/adamseeker\n\nTo contact me, please join my discord Server: \nhttps://discord.gg/WmDZHqJvKB\n\ntiktok account\nhttps://www.tiktok.com/@adam.seeker.official\n#merrychristmas \n#christmas \n#merrychristmasandhappynewyear",
+      "status": "uncategorized",
+      "auto_detected": true,
+      "needs_review": true,
+      "last_checked": "2026-12-23"
+    },
+    {
       "video_id": "CiOLQQ_7Nuk",
       "title": "Imam Qari Muhammad Abdullah bhaag gaya",
       "url": "https://www.youtube.com/watch?v=CiOLQQ_7Nuk",
@@ -2472,8 +2483,8 @@
       "last_checked": "2026-10-04"
     }
   ],
-  "last_updated": "2026-12-22",
-  "total_videos": 221,
+  "last_updated": "2026-12-23",
+  "total_videos": 222,
   "channel_url": "https://www.youtube.com/@AdamSeekerOfficial",
   "rebuild_date": "2026-10-04",
   "rebuild_reason": "Complete rebuild from scratch"
